@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>파스텔 덕질 사이트</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+    <img src="logo.jpg" class="logo">
+
+    <div>
+        <h1>파스텔 덕질 사이트</h1>
+        <p class="subtitle">내가 좋아하는 것들</p>
+    </div>
+
+    <div class="nav">
+        <button onclick="setCategory('all')">전체</button>
+        <button onclick="setCategory('everis')">에버리스</button>
+        <button onclick="setCategory('universe')">유니버스</button>
+        <button onclick="setCategory('cliche')">클리셰</button>
+    </div>
+</div>
+
+<hr>
+
+<input type="file" id="photoInput" accept="image/*" multiple>
+
+<div id="gallery"></div>
+
+<button onclick="adminLogin()">관리자</button>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+<!-- script -->
+<script src="script.js"></script>
+
+</body>
+</html>
